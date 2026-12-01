@@ -1,5 +1,5 @@
 
-# proyecto-integrador-uml-Grupo5
+# proyecto-integrador-uml-Grupo
 
 ## Descripción del proyecto
 
