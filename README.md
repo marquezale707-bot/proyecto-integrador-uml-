@@ -27,8 +27,7 @@ Analizar, modelar y diseñar un sistema integral que centralice las solicitudes 
 ## Integrantes y roles laborales
 *(En equipos de tres integrantes se combinan responsabilidades cubriendo los seis roles definidos en la guía)*:
 
-* **Juan Alberto Cisneros Ayala** (`27-2794-2026`) — *Arquitecto de Software y Modelador UML* / *Analista de Sistemas y Requisitos* / *Diseñador de Datos y Persistencia* (diagrama de clases integrado, arquitectura de paquetes/componentes/despliegue, modelo lógico, diccionario y script SQL, levantamiento de alcance, requisitos, trazabilidad y diagramas de comportamiento).
-* **Claudia Carolina Martínez Pérez** (`25-1225-2025`) — *Scrum Master y Coordinadora* / *Analista de Procesos e Interacciones* / *Responsable de Calidad, Integración y Documentación* (gestión de Product/Sprint Backlogs, seguimiento, retrospectiva, validación integral, reglas de negocio y consolidación del repositorio).
+
 
 ## Herramientas utilizadas
 * **Modelado UML:** StarUML versión 5.1.0 (archivo fuente `.mdj` y exportaciones `.png`).
