@@ -74,7 +74,7 @@ A continuación, se presenta la organización de las carpetas y documentos que f
   * [Archivo editable de StarUML (`proyecto.mdj`)](02-modelo-uml/proyecto.mdj)
 
 * **03. Base de datos (`03-persistencia/`)**
-  * - [Modelo lógico de datos](03-persistencia/modelo-logico.md)
+  * [Modelo lógico de datos](03-persistencia/modelo-logico.md)
   * [Diccionario de datos](03-persistencia/diccionario-datos.md)
   * [Script de SQL Server (`Base_Instituto.sql`)](03-persistencia/Base_Instituto.sql)
 
