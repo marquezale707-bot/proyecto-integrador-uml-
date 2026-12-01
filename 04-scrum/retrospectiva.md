@@ -1,7 +1,6 @@
 
 # Retrospectiva del Proyecto — Sistema Integral de Gestión de Atención Universitaria
 
-**Autora:** Alexa Nicole Marquez Fernandez
 
 [Ir a la página principal](../README.md)
 
