@@ -41,7 +41,7 @@ En esta parte se encuentran las funciones que no se desarrollarán dentro del pr
 
 Como el equipo está formado por tres integrantes, algunas responsabilidades se comparten para poder cubrir los seis roles definidos en la guía del proyecto.
 
-### Alexa Nicole Marquez Fernandez
+### Alexa Nicole Marquez Fernandez. (CARNET: 17-3920-2025)
 **Roles y responsabilidades:**
 * **Arquitecta de Software y Modeladora UML:** Encargada de realizar el diagrama de clases general, organizar la arquitectura del sistema y elaborar los diagramas de paquetes, componentes y despliegue.
 * **Analista de Sistemas y Requisitos:** Responsable de identificar las necesidades del sistema, definir el alcance, elaborar los requisitos funcionales y no funcionales, organizar la matriz de trazabilidad y desarrollar los diagramas de comportamiento.
