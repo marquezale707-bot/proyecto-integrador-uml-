@@ -90,14 +90,7 @@ A continuación, se presenta la organización de las carpetas y documentos que f
 * **06. Presentación y defensa (`07-presentacion/`)**
   * [Guía de presentación y distribución de la defensa](07-presentacion/README.md)
 
-## Instrucciones para abrir el archivo `.mdj`
 
-Para poder ver y editar los diagramas del proyecto en StarUML, se deben seguir estos pasos:
-
-1. Descargar el proyecto desde GitHub o descargar directamente el archivo `proyecto.mdj`, que se encuentra dentro de la carpeta `02-modelo-uml/`.
-2. Abrir el programa **StarUML versión 5.1.0** o una versión compatible.
-3. Seleccionar la opción **File > Open** y buscar el archivo `proyecto.mdj` que se descargó.
-4. Una vez abierto, aparecerán las carpetas del proyecto en el panel izquierdo. Desde ahí se pueden seleccionar los diferentes paquetes para revisar y editar los 9 diagramas del sistema.
 
 ## Descripción del modelo de datos
 
