@@ -1,31 +1,36 @@
 
 # Retrospectiva del Proyecto — Sistema Integral de Gestión de Atención Universitaria
 
+**Autora:** Alexa Nicole Marquez Fernandez
 
 [Ir a la página principal](../README.md)
 
-En esta sección presento una revisión de cómo fue el desarrollo del proyecto, tomando en cuenta las actividades que realicé, los aspectos que facilitaron el trabajo y las dificultades que se presentaron durante el proceso. También se incluyen algunas mejoras que podría aplicar en futuros proyectos.
+En este apartado comparto una reflexión sobre el desarrollo de mi proyecto, considerando los aspectos que me ayudaron a avanzar, las dificultades que encontré y los puntos que puedo mejorar en futuros trabajos.
 
 ## 1. Aspectos que funcionaron bien
 
-* **Organización de las actividades:** Trabajar con una planificación por etapas me permitió distribuir mejor las actividades del proyecto, organizar los documentos y avanzar de manera ordenada en cada una de las fases.
+- **Organización de las actividades:** Planificar el trabajo por etapas me permitió distribuir las tareas y avanzar de forma ordenada en cada parte del proyecto.
 
-* **Relación entre los requisitos y los modelos:** Mantener relacionados los requisitos funcionales (`RF-01` a `RF-11`) y las reglas de negocio (`RN-01` a `RN-07`) con los diagramas UML facilitó comprobar que las funcionalidades del sistema estuvieran representadas correctamente.
+- **Relación entre los requisitos y los diagramas:** Vincular los requisitos funcionales (`RF-01` a `RF-11`) con las reglas de negocio (`RN-01` a `RN-07`) me ayudó a mantener una relación entre las necesidades del sistema y los diagramas UML elaborados.
 
-* **Revisión de los documentos y diagramas:** Comparar los diagramas elaborados en StarUML versión 5 con el modelo lógico de datos me ayudó a identificar diferencias en las relaciones, cardinalidades y claves foráneas antes de preparar el script de SQL Server.
+- **Revisión de los modelos:** Comparar los diagramas realizados en StarUML versión 5 con el modelo lógico de datos me permitió identificar y corregir diferencias en las relaciones, cardinalidades y claves foráneas antes de preparar el script SQL.
 
 ## 2. Aspectos que puedo mejorar
 
-* **Mantener una misma nomenclatura:** Durante el desarrollo encontré algunas diferencias en los nombres de atributos, operaciones y estados entre los diagramas y las tablas de la base de datos. Esto hizo necesario revisar y corregir algunos documentos para mantener la misma información.
+- **Uniformidad en los nombres:** Durante el desarrollo encontré algunas diferencias en los nombres de atributos, operaciones y estados entre los diagramas y las tablas de la base de datos. Esto hizo necesario revisar varios elementos para mantener la misma estructura.
 
-* **Organizar mejor el tiempo:** Algunas actividades necesitaron más tiempo del que había previsto, especialmente la preparación de los diagramas, la revisión de los documentos y la elaboración del video de 2 minutos.
+- **Distribución del tiempo:** Algunas actividades me tomaron más tiempo del que había calculado, principalmente la elaboración de los diagramas, la revisión de documentos y la preparación del video explicativo.
 
-* **Realizar revisiones más frecuentes:** En algunas etapas dejé la revisión de ciertos detalles para después, lo que provocó que tuviera que regresar a documentos anteriores para hacer correcciones. Pude haber realizado comprobaciones más constantes durante el desarrollo.
+- **Revisión constante:** En algunas ocasiones dejé ciertas comprobaciones para el final, por lo que tuve que regresar a documentos anteriores para realizar correcciones. Es algo que puedo mejorar organizando revisiones durante cada etapa.
 
-## 3. Mejoras que aplicaría en futuros proyectos
+## 3. Mejoras para futuros proyectos
 
-* **Crear una guía de organización desde el inicio:** Antes de comenzar, prepararía una lista con los nombres que utilizaré para las clases, atributos, métodos, estados y tablas de SQL, con el propósito de mantener un mismo formato en todos los documentos.
+- **Preparar una guía desde el inicio:** Antes de comenzar un proyecto, establecería los nombres y formatos que utilizaré para las clases, atributos, métodos, estados y tablas de la base de datos.
 
-* **Establecer tiempos para cada actividad:** Organizaría mejor los horarios y las fechas de entrega de cada etapa, dejando un tiempo adicional para revisar los archivos, corregir errores y preparar la presentación final.
+- **Planificar mejor las fechas:** Distribuiría el tiempo de cada actividad de manera más precisa, dejando espacio para revisar los documentos y solucionar posibles errores antes de la entrega.
 
-* **Utilizar una lista de verificación:** Prepararía una lista para comprobar que los documentos estén completos, que los enlaces de GitHub funcionen, que los diagramas de StarUML se visualicen correctamente y que todos los archivos estén guardados en sus carpetas correspondientes antes de realizar la entrega.
+- **Crear una lista de verificación:** Utilizaría una lista para comprobar que los archivos estén completos, los enlaces de GitHub funcionen, los diagramas se visualicen correctamente y toda la documentación esté guardada en su carpeta correspondiente.
+
+## 4. Reflexión final
+
+El desarrollo de este proyecto me permitió poner en práctica los conocimientos adquiridos sobre análisis de sistemas, modelado UML, diseño de bases de datos y organización mediante Scrum. También me ayudó a reconocer la importancia de planificar las actividades, revisar cada detalle y mantener una documentación ordenada durante todo el proceso.
