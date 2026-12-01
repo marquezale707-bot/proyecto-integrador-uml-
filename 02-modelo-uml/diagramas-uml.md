@@ -13,7 +13,7 @@ Primero se debe descargar el archivo `proyecto.mdj` y abrirlo desde la aplicaci�
 
 ## 1. Diagrama de casos de uso
 
-**Archivo:** [01-Caso-de-uso.png](./01-Caso-de-uso.png)
+**Archivo:** ![Diagrama de casos de uso](./IMGs/01-Caso-de-uso.png)
 
 Este diagrama permite identificar quiénes utilizarán el sistema y cuáles serán las principales actividades que podrán realizar dentro de él.
 
