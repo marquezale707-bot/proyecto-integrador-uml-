@@ -84,7 +84,7 @@ A continuación, se presenta la organización de las carpetas y documentos que f
   * [Retrospectiva del equipo](04-scrum/retrospectiva.md)
 
 * **05. Validación y calidad (`05-validacion/`)**
-  * [Informe de validación y decisiones de calidad](05-validacion/validacion.md)
+  * [05. Informe de Validación y Decisiones de Calidad](./05-%20Validaci%C3%B3n/informe-validacion-calidad.md)
 
 * **06. Video explicativo (`06-video/`)**
   * [Guion y enlace al video de 2 minutos](06-video/README.md)
