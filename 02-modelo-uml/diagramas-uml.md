@@ -40,7 +40,7 @@ Se utilizan relaciones `<<include>>` cuando una actividad necesita realizar otra
 
 También se utiliza `<<extend>>` para representar acciones adicionales que pueden ocurrir dependiendo de la situación, como enviar una notificación cuando se realiza algún cambio importante.
 
-<img width="100%" height="relative" alt="01-Caso-de-uso.png" src="./IMGs/01-Caso-de-uso.png" />
+<img width="100%" height="relative" />
 
 ## 2. Diagrama de actividades
 
