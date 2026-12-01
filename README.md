@@ -86,10 +86,8 @@ A continuación, se presenta la organización de las carpetas y documentos que f
 * **05. Validación y calidad (`05-validacion/`)**
   * [05. Informe de Validación y Decisiones de Calidad](./05-%20Validaci%C3%B3n/informe-validacion-calidad.md)
 
-* **06. Video explicativo (`06-video/`)**
-  * [Guion y enlace al video de 2 minutos](06-video/README.md)
 
-* **07. Presentación y defensa (`07-presentacion/`)**
+* **06. Presentación y defensa (`07-presentacion/`)**
   * [Guía de presentación y distribución de la defensa](07-presentacion/README.md)
 
 ## Instrucciones para abrir el archivo `.mdj`
